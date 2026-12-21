@@ -407,8 +407,6 @@ ni -h
 
 ### Config
 
-A relative `NI_CONFIG_FILE` path is resolved from the current working directory, not from the directory selected by `-C`.
-
 ```ini
 ; ~/.nirc
 
@@ -448,6 +446,8 @@ export NI_CATALOG="false" # disable catalog mode, "existing" to only reuse exist
 # custom configuration file path in PowerShell accessible within the `$profile` path
 $Env:NI_CONFIG_FILE = 'C:\to\your\config\location'
 ```
+
+A relative `NI_CONFIG_FILE` path is resolved from the current working directory, not from the directory selected by `-C`.
 
 <br>
 
